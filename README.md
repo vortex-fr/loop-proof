@@ -1,2 +1,5 @@
 # loop-proof
-throwaway: FBK loop live-proof 2026-06-14
+
+Throwaway repo to prove the FBK dispatch loop.
+
+**how_to_test:** `cat value.txt` prints the current number.
